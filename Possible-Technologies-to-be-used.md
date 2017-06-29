@@ -1,5 +1,5 @@
 1. Cross platform (?)
-* Options are::
+* Options are  1. -->
 - Ionic Cordova, which is based on Apache Cordova, but it is not a native app. 
 - Worked with this at Ponttec in 2015-17.
 - Problem: Slow, Cross platform compilation takes LOADS of time.
